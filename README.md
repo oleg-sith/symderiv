@@ -11,4 +11,4 @@ Tree:  Add(Mul(Num(2), Pow(Var(x), Num(3))), Func(sin, Var(x)))
 Derivative:  6*x^2 + cos(x)
 ```
 
-Detailed description: [docs/dokumentace.md](docs/dokumentace.md)
+Detailed description: [dokumentace.md](dokumentace.md)
